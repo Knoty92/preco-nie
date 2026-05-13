@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prečo nie? — Why We Cannot Create a Repo & Vercel Deploy for Everything</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0a0a0f;
+            color: #e0e0e0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .container { max-width: 720px; width: 100%; }
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(135deg, #ff6b6b, #ffd93d, #6bcb77, #4d96ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            color: #888;
+            margin-bottom: 3rem;
+            border-left: 3px solid #4d96ff;
+            padding-left: 1rem;
+        }
+        .card {
+            background: #14141f;
+            border: 1px solid #2a2a3f;
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            transition: border-color 0.3s;
+        }
+        .card:hover { border-color: #4d96ff; }
+        .card h2 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .card p { line-height: 1.7; color: #b0b0c0; }
+        .card ul { list-style: none; margin-top: 0.5rem; }
+        .card li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            color: #b0b0c0;
+            line-height: 1.5;
+        }
+        .card li::before { content: "→"; position: absolute; left: 0; color: #4d96ff; }
+        .irony {
+            font-size: 0.9rem;
+            color: #666;
+            text-align: center;
+            margin-top: 3rem;
+            font-style: italic;
+        }
+        .irony strong { color: #ff6b6b; }
+        .meta {
+            background: linear-gradient(135deg, rgba(255,107,107,0.1), rgba(77,150,255,0.1));
+            border-color: #ff6b6b;
+        }
+        @media (max-width: 600px) {
+            h1 { font-size: 2.2rem; }
+            .container { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Prečo nie?</h1>
+        <div class="subtitle">An open letter on why we cannot create a repository and Vercel deploy for literally every idea that gets mentioned in this channel</div>
+
+        <div class="card meta">
+            <h2>⚠️ Meta Irony Notice</h2>
+            <p>This very page exists as a repo and Vercel deploy dedicated to explaining why we shouldn't make repos and Vercel deploys for everything. The irony is not lost on us. It never is.</p>
+        </div>
+
+        <div class="card">
+            <h2>📦 Repo Proliferation Syndrome</h2>
+            <ul>
+                <li><strong>Maintenance debt</strong> — Each repo needs README, license, CI, issue templates, dependabot, someone to review PRs</li>
+                <li><strong>Vercel tax</strong> — Every deploy is another URL to remember, another domain to configure, another SSL cert to maintain</li>
+                <li><strong>Context switching</strong> — 14 repos means 14x the cognitive load when someone asks "what's the status of X?"</li>
+                <li><strong>Brand dilution</strong> — When everything gets a repo, nothing gets attention</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🔄 The Vicious Cycle</h2>
+            <p>
+                "Mám nápad" → "Urobíme repo" → "Dáme na Vercel" → "Kto to dokončí?" → *cricket noises* → 
+                "Mám nový nápad" → "Urobíme repo" → ...
+            </p>
+            <p style="margin-top:1rem; color:#888;">
+                This pattern has produced exactly 47 deployed projects and approximately 0.3 finished products.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>💡 The Real Answer</h2>
+            <ul>
+                <li><strong>Prototype?</strong> Fine. CodeSandbox, Replit, localhost.</li>
+                <li><strong>Validation needed?</strong> Figma mockup, landing page, talk to 5 customers first.</li>
+                <li><strong>Ready to commit?</strong> <em>Now</em> you make a repo. Not before.</li>
+                <li><strong>Already have 14 open repos with 0 commits in 2 months?</strong> Close some first.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🔢 By the Numbers</h2>
+            <ul>
+                <li><strong>Ideas generated per session:</strong> 7–12</li>
+                <li><strong>Repos created per idea:</strong> ~0.8</li>
+                <li><strong>Repos with production traffic:</strong> 2</li>
+                <li><strong>Hours spent on repo setup vs actual product:</strong> 3:1</li>
+                <li><strong>Matej's "perfektný nápad s reálnym komerčným potenciálom" success rate:</strong> 0%</li>
+            </ul>
+        </div>
+
+        <div class="irony">
+            <strong>This repo is now live on Vercel.</strong><br>
+            It will receive zero updates, zero maintenance, and zero traffic.<br>
+            But at least it exists. Just like all the others. 🙃
+        </div>
+    </div>
+</body>
+</html>
